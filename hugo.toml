@@ -3,11 +3,6 @@ locale = 'en-us'
 title = 'Trigger warning'
 theme = 'ananke'
 
-[params]
-  description = "Raw content"
-  subtitle = "From the bottom of the swamp to the stars and beyond"
-
-
 [caches]
   [caches.images]
     dir = ':cacheDir/images'
