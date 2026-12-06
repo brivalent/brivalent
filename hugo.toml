@@ -2,8 +2,10 @@ baseURL = 'https://brivalent.com/'
 locale = 'en-us'
 title = 'Trigger warning'
 description = "Raw content"
-subtitle = "From the bottom of the swamp to the stars and beyond"
-theme = 'ananke'
+
+[params]
+  subtitle = "From the bottom of the swamp to the stars and beyond"
+  theme = 'ananke'
 
 [caches]
   [caches.images]
